@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "nanterre-coursenligne": {
+      "command": "python3",
+      "args": ["-m", "nanterre_agent.mcp_server"],
+      "env": {
+        "PYTHONPATH": "/chemin/vers/my_repo/src",
+        "NANTERRE_MOODLE_URL": "https://coursenligne.parisnanterre.fr",
+        "MOODLE_TOKEN": "",
+        "MOODLE_ICAL_URL": "",
+        "PLAYWRIGHT_STORAGE_STATE": "/chemin/vers/my_repo/session/storage_state.json",
+        "OUTPUT_DIR": "/chemin/vers/my_repo/output",
+        "DOWNLOADS_DIR": "/chemin/vers/my_repo/downloads"
+      }
+    }
+  }
+}

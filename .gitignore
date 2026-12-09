@@ -1,0 +1,32 @@
+# Environnement & secrets
+.env
+.env.*
+!.env.example
+session/
+*.cookies.json
+storage_state.json
+
+# Données téléchargées et documents générés
+downloads/
+output/
+*.docx
+*.ics
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
